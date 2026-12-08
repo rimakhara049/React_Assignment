@@ -9,7 +9,7 @@
 | **04** | Weather Dashboard | [View Live](https://react-assignment-7u8w-git-main-rima-khara.vercel.app/) |
 | **05** | Online Shopping Cart | [View Live](https://react-assignment-pt97-git-main-rima-khara.vercel.app/) |
 | **06** | Task Manager | [View Live](https://react-assignment-qwm6.vercel.app/) |
-| **07** | Authentication & Task Vault | [View Live](https://react-assignment-9ugp-git-main-rima-khara.vercel.app/dashboard) |
+| **07** | Authentication & Task Vault | [View Live](https://react-assignment-9ugp.vercel.app/login) |
 | **08** | Expense Tracker | [View Live](https://react-assignment-ylzc-git-main-rima-khara.vercel.app/) |
 | **09** | Blog CRUD Application | [View Live](https://react-assignment-p12k-git-main-rima-khara.vercel.app/) |
 |**10** | **Movie Search Explorer** | [Live Demo](assignment10-blush.vercel.app) |
