@@ -3,17 +3,20 @@
 
 | # | Project | Live Demo |
 | :-: | :--- | :--- |
-| **01** | Personal Portfolio | [View Live](https://your-assignment1.vercel.app) |
-| **02** | Student Information Portal | [View Live](https://your-assignment2.vercel.app) |
-| **03** | Employee Directory | [View Live](https://your-assignment3.vercel.app) |
-| **04** | Weather Dashboard | [View Live](https://your-assignment4.vercel.app) |
-| **05** | Online Shopping Cart | [View Live](https://your-assignment5.vercel.app) |
-| **06** | Task Manager | [View Live](https://your-assignment6.vercel.app) |
-| **07** | Authentication & Task Vault | [View Live](https://your-assignment7.vercel.app) |
-| **08** | Expense Tracker | [View Live](https://react-assignment-ylzc.vercel.app) |
-| **09** | Blog CRUD Application | [View Live](https://react-assignment-p12k.vercel.app) |
+| **01** | Personal Portfolio | [View Live](https://react-assignment-git-main-rima-khara.vercel.app/) |
+| **02** | Student Information Portal | [View Live](https://react-assignment-3n96-git-main-rima-khara.vercel.app/) |
+| **03** | Employee Directory | [View Live](https://react-assignment-9ooi.vercel.app/) |
+| **04** | Weather Dashboard | [View Live](react-assignment-7u8w-git-main-rima-khara.vercel.app) |
+| **05** | Online Shopping Cart | [View Live](https://react-assignment-pt97-git-main-rima-khara.vercel.app/) |
+| **06** | Task Manager | [View Live](https://react-assignment-qwm6.vercel.app/) |
+| **07** | Authentication & Task Vault | [View Live](react-assignment-9ugp-git-main-rima-khara.vercel.app) |
+| **08** | Expense Tracker | [View Live](https://react-assignment-ylzc-git-main-rima-khara.vercel.app/) |
+| **09** | Blog CRUD Application | [View Live](https://react-assignment-p12k-git-main-rima-khara.vercel.app/) |
+|**10** | **Movie Search Explorer** | [Live Demo](assignment10-blush.vercel.app) |
+| **11** | **Order Analytics Dashboard** | [Live Demo](assignment11-kohl.vercel.app) |
+| **12** | **Redux Toolkit E-Commerce** | [Live Demo](assignment12-mu.vercel.app) |
+| **13** | **Student Attendance System** | [Live Demo](assignment13-lyart.vercel.app) |
 
----
 
 ## Tech Stack
 
