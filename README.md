@@ -12,7 +12,7 @@
 | **07** | Authentication & Task Vault | [View Live](https://react-assignment-9ugp.vercel.app/login) |
 | **08** | Expense Tracker | [View Live](https://react-assignment-ylzc-git-main-rima-khara.vercel.app/) |
 | **09** | Blog CRUD Application | [View Live](https://react-assignment-p12k-git-main-rima-khara.vercel.app/) |
-|**10** | **Movie Search Explorer** | [Live Demo](assignment10-blush.vercel.app) |
+|**10** | **Movie Search Explorer** | [Live Demo](assignment10-9ay676f3x-rima-khara.vercel.app) |
 | **11** | **Order Analytics Dashboard** | [Live Demo](https://assignment11-kohl.vercel.app/) |
 | **12** | **Redux Toolkit E-Commerce** | [Live Demo](https://assignment12-git-main-rima-khara.vercel.app/) |
 | **13** | **Student Attendance System** | [Live Demo](https://assignment13-lyart.vercel.app/) |
